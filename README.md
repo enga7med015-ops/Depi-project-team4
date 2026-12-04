@@ -2,31 +2,37 @@
   <img src="depi-logo.png" alt="DEPI Logo" width="200">
 </p>
 
-<h1 align="center">Digital Egypt Pioneers Initiative</h1>
+<h1 align="center">DEPI | Team 4</h1>
 
-<h2 align="center">Vulnerability Analyst and Penetration Tester</h2>
+<h3 align="center">Vulnerability Analyst and Penetration Tester</h3>
 
 <p align="center">
-  <b>Team 4 | Cybersecurity Projects</b>
+  <img src="https://img.shields.io/badge/Program-Digital%20Egypt%20Pioneers-2563EB?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Team-04-16A34A?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Field-Cybersecurity-9333EA?style=for-the-badge">
 </p>
 
 ---
 
-## About This Repository
+## 🔷 About This Repository
 
-Welcome to Team 4's Projects Repository.
+Welcome to **Team 4's Cybersecurity Projects Repository**.
 
-This repository showcases our practical cybersecurity and penetration testing projects completed as part of the Digital Egypt Pioneers Initiative (DEPI).
+This repository showcases our practical penetration testing projects completed as part of the **Digital Egypt Pioneers Initiative (DEPI)** under the **Vulnerability Analyst and Penetration Tester** track.
 
-It documents our practical work in reconnaissance, enumeration, vulnerability assessment, exploitation, and security analysis.
+Our work focuses on identifying, analyzing, and assessing security vulnerabilities through practical exercises in authorized lab environments.
 
-## Instructor
+---
+
+## 👨‍🏫 Instructor
 
 **Ahmed Ashraf**
 
-## Team Members
+---
 
-| No. | Name |
+## 👥 Team Members
+
+| No. | Team Member |
 |:---:|---|
 | 01 | Mohamed Hossam |
 | 02 | Ahmed Ragab |
@@ -35,64 +41,108 @@ It documents our practical work in reconnaissance, enumeration, vulnerability as
 
 ---
 
-## Our Projects
+# 🚀 Our Projects
 
-### Project 01 — Seattle v0.3
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-01-2563EB?style=for-the-badge">
+</p>
 
-A penetration testing assessment of the intentionally vulnerable Seattle v0.3 web application.
+## 🔵 Project 01 — Seattle v0.3
 
-**Key Findings:**
+**Target:** Seattle v0.3 Web Application
+
+A practical penetration testing assessment of an intentionally vulnerable web application.
+
+### Key Activities & Findings
+
 - Reconnaissance and Network Scanning
 - Directory Enumeration
 - Username Enumeration
-- SQL Injection
-- Reflected and Stored XSS
+- Error-Based SQL Injection
+- UNION-Based SQL Injection
+- Boolean-Based Blind SQL Injection
+- Reflected Cross-Site Scripting (XSS)
+- Stored Cross-Site Scripting (XSS)
 - IDOR
 - Exposed PHPInfo
 - Path Traversal
 - Bruteforcable Session ID
 
-**Deliverables:**
-- Seattle Report (PDF)
-- Seattle Infographic
+### Project Deliverables
 
-### Project 02 — Blog
-
-A practical penetration testing project focused on identifying and assessing vulnerabilities in the Blog machine.
-
-**Main Activities:**
-- Reconnaissance
-- Scanning and Enumeration
-- Vulnerability Assessment
-- Exploitation
-- Post-Exploitation
-
-**Deliverables:**
-- Blog Report (PDF)
-- Blog Infographic
-
----
-
-## Tools & Technologies
-
-- Kali Linux
-- Nmap
-- Burp Suite
-- FFUF
-- Metasploit Framework
-- Hydra
-- Wireshark
-
----
-
-## Disclaimer
-
-All testing activities were conducted for educational purposes in authorized lab environments.
+| Deliverable | File |
+|---|---|
+| 📄 Technical Report | [Seattle Report (PDF)](Project-1-Seattle/Seattle-Report.pdf) |
+| 🖼️ Infographic | [Seattle Infographic](Project-1-Seattle/Seattle-Infographic.png) |
 
 ---
 
 <p align="center">
-  <b>DEPI | Team 4</b>
-  <br>
-  Vulnerability Analyst and Penetration Tester
+  <img src="https://img.shields.io/badge/PROJECT-02-16A34A?style=for-the-badge">
+</p>
+
+## 🟢 Project 02 — Blog
+
+**Target:** Blog Machine (TryHackMe)
+
+A practical penetration testing project focused on discovering and assessing security vulnerabilities in the target environment.
+
+### Main Activities
+
+- Reconnaissance
+- Scanning
+- Enumeration
+- Vulnerability Assessment
+- Exploitation
+- Post-Exploitation
+
+### Project Deliverables
+
+| Deliverable | File |
+|---|---|
+| 📄 Technical Report | [Blog Report (PDF)](Project-2-Blog/Blog-Report.pdf) |
+| 🖼️ Infographic | [Blog Infographic](Project-2-Blog/Blog-Infographic.png) |
+
+---
+
+## 🛠️ Tools & Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white">
+  <img src="https://img.shields.io/badge/Hydra-333333?style=flat-square">
+  <img src="https://img.shields.io/badge/FFUF-444444?style=flat-square">
+</p>
+
+---
+
+## 🎯 Learning Objectives
+
+- Understand penetration testing methodologies.
+- Perform reconnaissance and enumeration.
+- Identify and analyze common security vulnerabilities.
+- Gain practical experience with cybersecurity tools.
+- Document technical findings in professional reports.
+
+---
+
+## ⚠️ Disclaimer
+
+All activities documented in this repository were conducted for educational purposes within authorized lab environments.
+
+This repository is intended for cybersecurity education and learning only.
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DEPI-Team%204-2563EB?style=for-the-badge">
+</p>
+
+<h3 align="center">Learn • Practice • Secure</h3>
+
+<p align="center">
+  <b>Digital Egypt Pioneers Initiative</b>
 </p>
